@@ -1,9 +1,10 @@
 import Image from "next/image";
 
-export default function Footer() {
+export default function Footer({ showServices = true }: { showServices?: boolean }) {
   return (
     <>
       {/* ── Services strip (white background) ── */}
+      {showServices && (
       <section className="bg-white py-16 px-6 border-t border-gray-200">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
           {/* Free Delivery */}
@@ -47,6 +48,7 @@ export default function Footer() {
           </div>
         </div>
       </section>
+      )}
 
       {/* ── Dark footer ── */}
       <footer className="bg-[#1a1a1a] text-gray-400 py-14 px-6">

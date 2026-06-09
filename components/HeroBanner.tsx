@@ -124,9 +124,8 @@ export default function HeroBanner() {
               <button
                 key={index}
                 onClick={() => setCurrentSlide(index)}
-                className={`h-2 rounded-full transition-all ${
-                  index === currentSlide ? "bg-red-500 w-8" : "bg-gray-500 w-2"
-                }`}
+                className={`h-2 rounded-full transition-all ${index === currentSlide ? "bg-red-500 w-8" : "bg-gray-500 w-2"
+                  }`}
                 aria-label={`Go to slide ${index + 1}`}
               />
             ))}
